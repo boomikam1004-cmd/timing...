@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shinchan's Cute World ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Comic Sans MS', cursive;
+            background: linear-gradient(135deg,
+                #ffc8dd, #cdb4db, #bde0fe);
+            overflow: auto;
+            padding: 25px 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 650px;
+            padding: 30px;
+            text-align: center;
+            background: rgba(255,255,255,0.85);
+            border-radius: 30px;
+            box-shadow: 0 10px 35px #a78bbd;
+            animation: appear 1.5s ease;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 32px;
+        }
+
+        .shinchan-img {
+            width: 220px;
+            height: 230px;
+            object-fit: contain;
+            margin: 15px;
+            animation: bounce 2s infinite;
+        }
+
+        h2 {
+            color: #7952a3;
+            margin: 10px;
+        }
+
+        .message {
+            color: #777;
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        .info {
+            background: #ffe5f0;
+            padding: 18px;
+            margin: 15px;
+            border-radius: 20px;
+            color: #a83270;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        button {
+            background: #e75480;
+            color: white;
+            border: none;
+            padding: 13px 28px;
+            border-radius: 25px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ad3670;
+            transform: scale(1.08);
+        }
+
+        .footer {
+            margin-top: 20px;
+            color: #a04c83;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌸 Welcome to My World 🌸</h1>
+
+        <!-- Shinchan Picture -->
+        <img
+            class="shinchan-img"
+            src="https://i.pinimg.com/736x/95/b6/bb/95b6bbf6fbe1aac3a73edfa38a1939a6.jpg"
+            alt="Shinchan Cartoon"
+        >
+
+        <h2>Hey! It's Shinchan 😜</h2>
+
+        <p class="message">
+            Life is beautiful! Enjoy every moment,
+            laugh a little louder and stay happy! 💗
+        </p>
+
+        <div class="info" id="date">
+            📅 Loading Date...
+        </div>
+
+        <div class="info" id="time">
+            ⏰ Loading Time...
+        </div>
+
+        <button onclick="showMessage()">
+            Click Me! 💕
+        </button>
+
+        <p class="footer">
+            ✨ Stay Happy | Keep Smiling | Spread Love ✨
+        </p>
+
+    </div>
+
+    <script>
+
+        function updateDateTime() {
+
+            var now = new Date();
+
+            document.getElementById("date").innerHTML =
+                "📅 " + now.toDateString();
+
+            document.getElementById("time").innerHTML =
+                "⏰ " + now.toLocaleTimeString();
+
+        }
+
+        function showMessage() {
+            alert("Hehehe! 😜 Have a wonderful day! ❤️");
+        }
+
+        updateDateTime();
+
+        setInterval(updateDateTime, 1000);
+
+    </script>
+
+</body>
+</html>
+
